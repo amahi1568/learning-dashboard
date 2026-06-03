@@ -40,6 +40,4 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# editor / AI metadata
-AGENTS.md
-CLAUDE.md
+
